@@ -20,10 +20,10 @@ conda env create -f environment.yml
 
 The paired spatial multi-omics datasets used for model training in this project are sourced from:
 
-1. **Tonsil Cancer Add**  
+1. **Tonsil Add-on**  
    [10x Genomics dataset](https://www.10xgenomics.com/datasets/visium-cytassist-gene-and-protein-expression-library-of-human-tonsil-with-add-on-antibodies-h-e-6-5-mm-ffpe-2-standard)
 
-2. **Tonsil Cancer**  
+2. **Tonsil**  
    [10x Genomics dataset](https://www.10xgenomics.com/datasets/gene-protein-expression-library-of-human-tonsil-cytassist-ffpe-2-standard)
 
 3. **Breast Cancer**  
